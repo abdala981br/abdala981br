@@ -1,12 +1,12 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=E68057&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Lucas+Abdala;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+UNESP;Backend+%E2%80%A2+Mobile+Flutter+%E2%80%A2+Dados+%26+SQL;C%2FC%2B%2B%2C+Python%2C+Java%2C+Dart+%26+C%23" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=E68057&center=true&vCenter=true&width=540&lines=Ol%C3%A1%2C+eu+sou+o+Lucas+Abdala;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+UNESP;Software+%E2%80%A2+Dados+%26+SQL+%E2%80%A2+IA+%E2%80%A2+Mobile;Python%2C+C%2FC%2B%2B%2C+Java%2C+JavaScript+%26+Dart" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
   Estudante do <strong>10º semestre de Ciência da Computação na UNESP</strong> (Rio Claro, SP • conclusão prevista: 12/2027).<br>
-  Foco em <strong>Desenvolvimento de Software (Backend, Mobile Flutter/Dart e Bancos de Dados/SQL)</strong>.
+  Foco em <strong>Desenvolvimento de Software, Bancos de Dados/SQL, Mobile (Flutter) e Inteligência Artificial</strong>.
 </p>
 
 <p align="center">
@@ -25,9 +25,9 @@
 
 ### Sobre Mim
 
-Minha base técnica vem do desenvolvimento em **C/C++**, **estruturas de dados**, **compiladores** e **modelagem relacional em SQL**. Ao longo da graduação, atuei em projetos de extensão universitária voltados a **acessibilidade mobile** (como Líder Técnico e Desenvolvedor Flutter no *Helper Apps*) e **Realidade Aumentada** (Unity/C# no *Quantum Go*), além de vivência com metodologias ágeis na empresa júnior *Info Jr.*
+Estudante de Ciência da Computação na **UNESP — Rio Claro**, com base sólida em **C/C++, estruturas de dados, compiladores, modelagem relacional em SQL** e forte interesse em **desenvolvimento de software, inteligência artificial e segurança da informação**.
 
-Atualmente, concentro meus estudos e projetos em **aplicações web e mobile ponta a ponta**, integração entre front-end e back-end, **bancos de dados SQL/NoSQL** e **sistemas embarcados (IoT)**.
+Ao longo da graduação, atuei em projetos de extensão voltados à **acessibilidade mobile** (liderança técnica ágil com Scrum e desenvolvimento Flutter no *Helper Apps*), na empresa júnior *Info Jr.* e em soluções práticas envolvendo aplicações full-stack, migração SQL para NoSQL, simulação estatística e sistemas embarcados (IoT). Busco oportunidades para aplicar meus conhecimentos em projetos inovadores e continuar evoluindo profissionalmente.
 
 - **Localização:** Rio Claro, SP (disponível para estágio presencial, híbrido ou remoto)
 - **Idiomas:** Português (nativo), Inglês (intermediário), Espanhol (intermediário)
@@ -51,14 +51,17 @@ Atualmente, concentro meus estudos e projetos em **aplicações web e mobile pon
 
 | Projeto | Tecnologias | Descrição |
 | :--- | :---: | :--- |
-| **[Abdookies](https://github.com/abdala981br?tab=repositories)** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | Vitrine digital e painel operacional para operação artesanal em Rio Claro (catálogo, carrinho, rotas protegidas e gestão com Firebase e Google Sheets). |
-| **[VemProJogo](https://github.com/abdala981br?tab=repositories)** | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | Aplicação web full-stack com front-end HTML/CSS/JS, backend modular em Python, modelagem dupla em SQLite e PostgreSQL, conteinerização e testes automatizados. |
-| **[Imobiliária 7 Amigos](https://github.com/abdala981br?tab=repositories)** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) | Sistema multiperfil de gestão imobiliária em Node/Express, com destaque para a migração da camada de dados de PostgreSQL (Neon) para MongoDB Atlas. |
-| **[Helper Apps — Acessibilidade](https://github.com/abdala981br?tab=repositories)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) | Protótipo mobile em Flutter/Dart voltado à locomoção de pessoas com deficiência visual, com câmera em tempo real, fluxo de permissões e base de acessibilidade. |
-| **[Quantum Go](https://github.com/PAEG-ProjetosXR/QuantumGo)** | ![Unity](https://img.shields.io/badge/Unity-100000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) | Jogo educativo em Realidade Aumentada focado em História da Física (projeto de extensão universitária na UNESP). |
-| **[Compressão de Imagens (ED2)](https://github.com/abdala981br?tab=repositories)** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) | Armazenamento e gerenciamento de imagens PGM binarizadas em arquivo binário com compressão RLE, remoção lógica, compactação e índices por offsets. |
+| **[Abdookies](https://github.com/abdala981br/CookieDashboard)** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | Vitrine digital e painel operacional para operação artesanal em Rio Claro (catálogo, carrinho, rotas protegidas e gestão com Firebase e Google Sheets). |
+| **[VemProJogo](https://github.com/abdala981br/VemProJOgo)** | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | Aplicação web full-stack com front-end HTML/CSS/JS, backend modular em Python, modelagem dupla em SQLite e PostgreSQL, conteinerização e testes automatizados. |
+| **[Imobiliária 7 Amigos](https://github.com/abdala981br/imobiliaria-7amigos)** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) | Sistema multiperfil de gestão imobiliária em Node/Express, com destaque para a migração da camada de dados de PostgreSQL (Neon) para MongoDB Atlas. |
+| **[Helper Apps — Acessibilidade](https://github.com/abdala981br/PAEGcnn)** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) | Protótipo mobile em Flutter/Dart voltado à locomoção de pessoas com deficiência visual, com câmera em tempo real, fluxo de permissões e base de acessibilidade. |
+| **[Compressão de Imagens (ED2)](https://github.com/abdala981br/Compressao-e-gerenciamento-de-imagens)** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) | Armazenamento e gerenciamento de imagens PGM binarizadas em arquivo binário com compressão RLE, remoção lógica, compactação e índices por offsets. |
+| **[Manipulação de Imagens (.pgm)](https://github.com/abdala981br)** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) | Estrutura de lista encadeada em C para manipular imagens `.pgm` via CLI (espelhamento, inversão e limiarização). |
+| **[Simulação de Filas — Monte Carlo](https://github.com/abdala981br)** | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) | Simulação de sistemas de filas multi-servidor em Python com análise estatística de métricas operacionais e intervalos de confiança. |
 | **[MyBC Compiler](https://github.com/rolisola/Compiladores)** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) | *My Basic Calculator.* Compilador e calculadora que processa operações em bases **Hexadecimal** e **Octal**. |
-| **[Caixa de Remédios Inteligente](https://github.com/abdala981br?tab=repositories)** | ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) | Solução IoT acadêmica voltada à acessibilidade para usuários com dificuldades motoras, com controle de horários e alertas programados. |
+| **[Caixa de Remédios Inteligente](https://github.com/abdala981br)** | ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) | Solução IoT acadêmica voltada à acessibilidade para usuários com dificuldades motoras, com controle de horários e alertas programados. |
+
+> Também desenvolvi estudos práticos em **Inteligência Artificial** (otimização e aprendizado), **Segurança da Informação** (ambiente controlado) e participação anterior no projeto de extensão *Quantum Go* (C#/Unity).
 
 ---
 
@@ -93,12 +96,12 @@ Atualmente, concentro meus estudos e projetos em **aplicações web e mobile pon
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
 
-**Game Dev, Embarcados & Ferramentas**
+**Embarcados, Ferramentas & Engines**
 
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Godot](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine&logoColor=478cbf)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+![Godot](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine&logoColor=478cbf)
